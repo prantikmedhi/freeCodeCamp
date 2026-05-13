@@ -124,7 +124,7 @@ function ExpensiveSquare({ num }) {
 export default ExpensiveSquare;
 ```
 
-This will make sure the function is memoized by caching the result, so calculation happens only when the `num` variable changes, not when anything changes in the component it's being used in.
+This will make sure the function is memoized by caching the result, so the calculation only re-runs when the `num` variable changes. The `ExpensiveSquare` component itself still re-renders whenever `timer` updates in the parent.
 
 The `calculateSquare` function call is not running any time `timer` changes anymore but on the initial render and when `num` changes.
 
